@@ -48,7 +48,7 @@ and move the content effort to the product domain instead.
 - [x] Journaling after a breakup — `journaling after breakup`
 - [x] What to write when you don't know what to write — `what to write in a journal`
 - [x] How often should you write in a journal? — `how often journal`
-- [ ] Morning pages explained — `morning pages`
+- [x] Morning pages explained — `morning pages`
 - [ ] Journaling before bed — `night journaling`, `journal before bed`
 - [ ] Journaling for ADHD — `journaling adhd`
 - [ ] The science behind gratitude journaling — `gratitude journal benefits`

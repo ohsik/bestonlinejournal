@@ -50,7 +50,7 @@ and move the content effort to the product domain instead.
 - [x] How often should you write in a journal? — `how often journal`
 - [x] Morning pages explained — `morning pages`
 - [x] Journaling before bed — `night journaling`, `journal before bed`
-- [ ] Journaling for ADHD — `journaling adhd`
+- [x] Journaling for ADHD — `journaling adhd`
 - [ ] The science behind gratitude journaling — `gratitude journal benefits`
 - [ ] How to restart a journal you abandoned — `restart journaling`
 

@@ -51,7 +51,7 @@ and move the content effort to the product domain instead.
 - [x] Morning pages explained — `morning pages`
 - [x] Journaling before bed — `night journaling`, `journal before bed`
 - [x] Journaling for ADHD — `journaling adhd`
-- [ ] The science behind gratitude journaling — `gratitude journal benefits`
+- [x] The science behind gratitude journaling — `gratitude journal benefits`
 - [ ] How to restart a journal you abandoned — `restart journaling`
 
 ## Done and not to be repeated

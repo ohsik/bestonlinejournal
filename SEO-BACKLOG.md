@@ -52,7 +52,7 @@ and move the content effort to the product domain instead.
 - [x] Journaling before bed — `night journaling`, `journal before bed`
 - [x] Journaling for ADHD — `journaling adhd`
 - [x] The science behind gratitude journaling — `gratitude journal benefits`
-- [ ] How to restart a journal you abandoned — `restart journaling`
+- [x] How to restart a journal you abandoned — `restart journaling`
 
 ## Done and not to be repeated
 
